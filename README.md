@@ -1,3 +1,9 @@
+<!-- INERTIA-LIFECYCLE:START -->
+> **Project lifecycle / 项目生命周期：`MAINTENANCE` · 按需维护**  
+> 保留静态记录应用；按实际记录与功能需求更新。公开仓库不得提交未经授权的私人信息或敏感媒体。  
+> 状态确认日期：2026-12-08 (JST)。此标记为维护约定，不改变 GitHub 仓库设置。
+<!-- INERTIA-LIFECYCLE:END -->
+
 # M 的美女之路
 
 一个为 GitHub Pages 设计的零构建静态 PWA。现在包含两个并列模块：
